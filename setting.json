@@ -1,0 +1,97 @@
+{ 
+  "editor.fontFamily": "JetBrains Mono",
+  "editor.fontSize": 14,
+  "editor.fontLigatures": true,
+  "editor.minimap.enabled": false,
+  "editor.formatOnSave": false,
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 10000,
+  "editor.formatOnPaste": true,
+  "editor.cursorBlinking": "smooth",
+  "workbench.iconTheme": "material-icon-theme",
+  "editor.guides.bracketPairs": true,
+  "editor.stickyScroll.enabled": false,
+  "workbench.tree.enableStickyScroll": false,
+  "explorer.compactFolders": false,
+  "editor.gotoLocation.multipleDefinitions": "goto",
+  "[vue]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "chat.viewSessions.orientation": "stacked",
+  "terminal.integrated.profiles.linux": {
+    "bash": {
+      "path": "bash",
+      "icon": "terminal-bash",
+    },
+    "zsh": {
+      "path": "/usr/bin/zsh",
+    },
+    "fish": {
+      "path": "fish",
+    },
+    "tmux": {
+      "path": "tmux",
+      "icon": "terminal-tmux",
+    },
+    "pwsh": {
+      "path": "pwsh",
+      "icon": "terminal-powershell",
+    },
+  },
+  "terminal.integrated.defaultProfile.linux": "zsh",
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": false,
+    "strings": false,
+  },
+  "editor.suggestOnTriggerCharacters": true,
+  "editor.quickSuggestionsDelay": 0,
+  "editor.inlineSuggest.enabled": true,
+  "editor.suggestSelection": "first",
+  "editor.acceptSuggestionOnEnter": "on",
+  "workbench.editor.enablePreview": false,
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[php]": {
+    "editor.defaultFormatter": "DEVSENSE.phptools-vscode"
+  },
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "workbench.productIconTheme": "jetbrains-product-icon-theme",
+  "workbench.colorTheme": "Catppuccin Latte",
+  "securecoder.enabled": true,
+  "securecoder.scannerBackend": "semgrep",
+   // 1. Mencegah IDE memindai perubahan file (Sangat menghemat CPU & RAM)
+  "files.watcherExclude": {
+    "**/.git/objects/**": true,
+    "**/.git/subtree-cache/**": true,
+    "**/node_modules/**": true,
+    "**/vendor/**": true,
+    "**/storage/framework/cache/**": true,
+    "**/bootstrap/cache/**": true
+  },
+  // 2. Mengecualikan folder dari hasil pencarian global (Ctrl + Shift + F)
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/bower_components": true,
+    "**/vendor": true,
+    "**/storage/framework": true,
+    "**/storage/logs": true,
+    "**/*.code-search": true
+  },
+  // 3. Menyembunyikan folder dari Sidebar Explorer (Opsional)
+  // Hapus tanda komentar (//) di bawah jika Anda ingin folder ini tidak tampil sama sekali di sidebar
+  "files.exclude": {
+    "**/.git": true,
+    "**/.svn": true,
+    "**/.hg": true,
+    "**/CVS": true,
+    "**/.DS_Store": true,
+    "**/Thumbs.db": true
+    // "**/node_modules": true,
+    // "**/vendor": true
+  }
+}
